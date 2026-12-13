@@ -1,0 +1,23 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "cataclysm:void_jaw"
+    },
+    {
+      "item": "cataclysm:void_jaw"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "minecraft:ice"
+    }
+  ],
+  "recipe_book_tab": "drinks",
+  "result": {
+    "item": "lendersdelight:void_popsicle"
+  }
+}

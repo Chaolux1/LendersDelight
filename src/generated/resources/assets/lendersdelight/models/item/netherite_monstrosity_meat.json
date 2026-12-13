@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "lendersdelight:item/netherite_monstrosity_meat"
+  }
+}

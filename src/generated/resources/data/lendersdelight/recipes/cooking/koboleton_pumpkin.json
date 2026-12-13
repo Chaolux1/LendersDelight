@@ -1,0 +1,20 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "item": "minecraft:pumpkin"
+  },
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "lendersdelight:cooked_koboleton_meat"
+    },
+    {
+      "item": "lendersdelight:cooked_koboleton_meat"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "item": "lendersdelight:koboleton_pumpkin"
+  }
+}

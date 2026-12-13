@@ -1,0 +1,17 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "lendersdelight:cooked_berserker"
+    },
+    {
+      "item": "lendersdelight:cooked_berserker"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "item": "lendersdelight:berserker_stick"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "lendersdelight:cindaria_hat"
+    },
+    {
+      "item": "lendersdelight:scylla_snake"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "item": "lendersdelight:scylla_snake_glazed_cindaria_hat"
+  }
+}

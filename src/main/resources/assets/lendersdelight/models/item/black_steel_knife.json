@@ -1,6 +1,0 @@
-{
-  "parent": "item/handheld",
-  "textures": {
-    "layer0": "lendersdelight:item/black_steel_knife"
-  }
-}

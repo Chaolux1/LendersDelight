@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_coral_chunk": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "cataclysm:coral_chunk"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "lendersdelight:coral_chunk_sandwich"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_coral_chunk",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "lendersdelight:coral_chunk_sandwich"
+    ]
+  },
+  "sends_telemetry_event": false
+}

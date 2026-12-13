@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "cooked_lionfish": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "cataclysm:lionfish"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "lendersdelight:cook/cooked_lionfish_from_smoking"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "cooked_lionfish",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "lendersdelight:cook/cooked_lionfish_from_smoking"
+    ]
+  },
+  "sends_telemetry_event": false
+}

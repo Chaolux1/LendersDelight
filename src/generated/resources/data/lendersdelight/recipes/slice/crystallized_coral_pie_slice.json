@@ -1,0 +1,23 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "lendersdelight:crystallized_coral_pie"
+    }
+  ],
+  "result": [
+    {
+      "count": 4,
+      "item": "lendersdelight:crystallized_coral_pie_slice"
+    }
+  ],
+  "tool": [
+    {
+      "type": "farmersdelight:tool_action",
+      "action": "knife_dig"
+    },
+    {
+      "tag": "forge:tools/knives"
+    }
+  ]
+}

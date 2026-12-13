@@ -1,0 +1,20 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "cataclysm:coral_chunk"
+    },
+    {
+      "item": "farmersdelight:rice"
+    },
+    {
+      "item": "lendersdelight:void_custard"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "item": "lendersdelight:coral_and_void"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "lendersdelight:cook/raw_warlock_deepling_meat_from_campfire_cooking"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "raw_warlock_deepling_meat": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "lendersdelight:raw_warlock_deepling_meat"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "raw_warlock_deepling_meat",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "lendersdelight:cook/raw_warlock_deepling_meat_from_campfire_cooking"
+    ]
+  },
+  "sends_telemetry_event": false
+}

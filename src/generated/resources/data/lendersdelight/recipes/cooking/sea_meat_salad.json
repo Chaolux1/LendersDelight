@@ -1,0 +1,20 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "lendersdelight:cooked_crab_legs"
+    },
+    {
+      "item": "lendersdelight:hippocamtus"
+    },
+    {
+      "item": "lendersdelight:symbiocto_tentacle"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "item": "lendersdelight:sea_meat_salad"
+  }
+}

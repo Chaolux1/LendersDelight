@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "cooked_coral_golem_meat": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "lendersdelight:coral_golem_meat"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "lendersdelight:cook/cooked_coral_golem_meat"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "cooked_coral_golem_meat",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "lendersdelight:cook/cooked_coral_golem_meat"
+    ]
+  },
+  "sends_telemetry_event": false
+}
