@@ -20,7 +20,7 @@ public class LacrimaAnchorKnife extends KnifeItem {
         if(event.phase !=TickEvent.Phase.END) return;
         Player player=event.player;
         if(!player.isInWater()) return;
-        boolean holdKnife=player.getMainHandItem().getItem() == ModItems.LACRIMA_ANCHOR_KNIFE.get() || player.getOffhandItem().getItem() == ModItems.LACRIMA_ANCHOR_KNIFE.get();
+        boolean holdKnife=player.getMainHandItem().getItem() == ModItems.LACRIME_ANCHOR_KNIFE.get() || player.getOffhandItem().getItem() == ModItems.LACRIME_ANCHOR_KNIFE.get();
         if(holdKnife) {
             player.setDeltaMovement(player.getDeltaMovement().x,Math.max(-0.6,player.getDeltaMovement().y - 0.1),player.getDeltaMovement().z);
         }
