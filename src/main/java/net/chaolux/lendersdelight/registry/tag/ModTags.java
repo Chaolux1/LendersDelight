@@ -13,6 +13,9 @@ public class ModTags {
         public static final TagKey<Item> EXPLOSION_IMMUNE_ITEM=modItemTag("cataclysm","explosion_immune_item");
         public static final TagKey<Item> KNIVES=modItemTag("farmersdelight","tools/knives");
         public static final TagKey<Item> ORIGINS_MEAT=modItemTag("origins","meat");
+        public static final TagKey<Item> KEY=modItemTag("lendersdelight","key");
+        public static final TagKey<Item> MUSHROOMS=modItemTag("lendersdelight","fungal");
+
     }
 
     public static class Blocks {

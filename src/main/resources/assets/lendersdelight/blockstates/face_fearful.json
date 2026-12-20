@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "lendersdelight:block/face_fearful",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "lendersdelight:block/face_fearful"
+    },
+    "facing=south": {
+      "model": "lendersdelight:block/face_fearful",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "lendersdelight:block/face_fearful",
+      "y": 270
+    }
+  }
+}

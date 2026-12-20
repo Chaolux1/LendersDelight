@@ -1,9 +1,6 @@
 package net.chaolux.lendersdelight.data;
 
-import net.chaolux.lendersdelight.data.recipe.ModCookingRecipes;
-import net.chaolux.lendersdelight.data.recipe.ModCraftingRecipes;
-import net.chaolux.lendersdelight.data.recipe.ModCuttingRecipes;
-import net.chaolux.lendersdelight.data.recipe.ModSmeltingRecipes;
+import net.chaolux.lendersdelight.data.recipe.*;
 import net.minecraft.MethodsReturnNonnullByDefault;
 import net.minecraft.data.PackOutput;
 import net.minecraft.data.recipes.FinishedRecipe;
@@ -25,6 +22,7 @@ public class Recipes extends RecipeProvider {
         ModCookingRecipes.register(finishedRecipeConsumer);
         ModCuttingRecipes.register(finishedRecipeConsumer);
         ModSmeltingRecipes.register(finishedRecipeConsumer);
+        ModPulsatingRecipes.register(finishedRecipeConsumer);
     }
 
 }

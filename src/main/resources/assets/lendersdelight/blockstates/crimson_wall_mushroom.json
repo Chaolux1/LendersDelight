@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "lendersdelight:block/crimson_wall_mushroom",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "lendersdelight:block/crimson_wall_mushroom"
+    },
+    "facing=south": {
+      "model": "lendersdelight:block/crimson_wall_mushroom",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "lendersdelight:block/crimson_wall_mushroom",
+      "y": 270
+    }
+  }
+}

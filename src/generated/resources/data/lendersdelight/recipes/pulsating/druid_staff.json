@@ -1,0 +1,17 @@
+{
+  "type": "lendersdelight:pulsating",
+  "ingredients": [
+    {
+      "item": "lendersdelight:druid_staff"
+    },
+    {
+      "item": "lendersdelight:eternal_leaves"
+    }
+  ],
+  "repair": true,
+  "result": {
+    "count": 1,
+    "item": "lendersdelight:druid_staff"
+  },
+  "value": 256
+}

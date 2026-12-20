@@ -49,5 +49,14 @@
   "command.lendersdelight.stat.disable": "(Disable)",
 
   "key.categories.lendersdelight": "L_Ender 's Delight",
-  "key.lendersdelight.open_stat": "Open Stat GUI"
+  "key.lendersdelight.open_stat": "Open Stat GUI",
+
+  "itemGroup.lendersdelight": "L_Ender's Cataclysm Delight",
+  "container.lendersdelight.pulsating_crafting_table": "Pulsating Crafting Table",
+
+  "effect.lendersdelight.flower_poison": "Flower Poison",
+  "effect.lendersdelight.golden_burger": "Golden Burger",
+  "effect.lendersdelight.fungal_madness": "Fungal Madness",
+  "effect.lendersdelight.playful_roots": "Playful Roots"
+
 }

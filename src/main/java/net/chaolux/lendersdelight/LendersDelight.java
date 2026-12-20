@@ -5,12 +5,17 @@ import com.tterrag.registrate.Registrate;
 import com.tterrag.registrate.util.nullness.NonNullSupplier;
 import net.chaolux.lendersdelight.compatibility.CompatCreativeTabs;
 import net.chaolux.lendersdelight.compatibility.CompatDatapacks;
+import net.chaolux.lendersdelight.registry.block.ModBlockEntityTypes;
 import net.chaolux.lendersdelight.registry.block.ModBlocks;
+import net.chaolux.lendersdelight.registry.crafting.ModRecipeSerializers;
+import net.chaolux.lendersdelight.registry.crafting.ModRecipeTypes;
+import net.chaolux.lendersdelight.registry.effect.ModEffects;
+import net.chaolux.lendersdelight.registry.item.ModCreativeTabs;
 import net.chaolux.lendersdelight.registry.item.ModItems;
+import net.chaolux.lendersdelight.registry.menu.ModMenuTypes;
 import net.chaolux.lendersdelight.registry.stat.ModNetwork;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.CreativeModeTab;
-import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.event.BuildCreativeModeTabContentsEvent;
@@ -38,6 +43,12 @@ public class LendersDelight
         ModItems.register();
         ModBlocks.register();
         ModNetwork.register();
+        ModCreativeTabs.register();
+        ModEffects.register();
+        ModBlockEntityTypes.register();
+        ModMenuTypes.register();
+        ModRecipeSerializers.register();
+        ModRecipeTypes.register();
 
         modEventBus.addListener(this::commonSetup);
         MinecraftForge.EVENT_BUS.register(this);
@@ -45,6 +56,7 @@ public class LendersDelight
         modEventBus.addListener(CompatDatapacks::onAddPackFinders);
         ModLoadingContext.get().registerConfig(ModConfig.Type.SERVER, ServerConfig.SPEC);
         ModLoadingContext.get().registerConfig(ModConfig.Type.COMMON, Config.SPEC);
+
     }
 
     private void commonSetup(final FMLCommonSetupEvent event)
@@ -54,7 +66,8 @@ public class LendersDelight
 
     private void addCreative(BuildCreativeModeTabContentsEvent event)
     {
-        if (event.getTabKey() == CreativeModeTabs.FOOD_AND_DRINKS) {
+        if (event.getTab() == ModCreativeTabs.TAB_LENDERS_DELIGHT.get()) {
+            CompatCreativeTabs compatCreativeTabs=new CompatCreativeTabs(event,"cataclysm_delicacies");
             event.accept(ModItems.LEVIATHAN.get());
             event.accept(ModItems.COOKED_LEVIATHAN.get());
             event.accept(ModItems.ENDER_GOLEM_MEAT.get());
@@ -117,16 +130,61 @@ public class LendersDelight
             event.accept(ModItems.LEVIATHAN_AND_ABYSSAL_EGG.get());
             event.accept(ModItems.SCYLLA_SNAKE_GLAZED_CINDARIA_HAT.get());
             event.accept(ModItems.IMPROVED_DOG_FOOD.get());
-        }
-        if (event.getTabKey() == CreativeModeTabs.COMBAT) {
-            CompatCreativeTabs compatCreativeTabs=new CompatCreativeTabs(event,"cataclysm_delicacies");
             event.accept(ModItems.ABYSSAL_KNIFE.get());
             event.accept(ModItems.ANCIENT_KNIFE.get());
             event.accept(ModItems.BLACK_STEEL_KNIFE.get());
             compatCreativeTabs.accept(ModItems.IGNITIUM_KNIFE);
             compatCreativeTabs.accept(ModItems.WITHERITE_KNIFE);
             compatCreativeTabs.accept(ModItems.CURSIUM_KNIFE);
-            event.accept(ModItems.LACRIMA_ANCHOR_KNIFE.get());
+            event.accept(ModItems.LACRIME_ANCHOR_KNIFE.get());
+            event.accept(ModItems.MIST_KEY.get());
+            event.accept(ModItems.MIST_FRAGMENT.get());
+            event.accept(ModItems.DRUID_KEY.get());
+            event.accept(ModItems.DRUID_STAFF.get());
+            event.accept(ModItems.MANDRAKE_LEAF.get());
+            event.accept(ModItems.MANYFACE_KEY.get());
+            event.accept(ModItems.MYCELIUM_KEY.get());
+            event.accept(ModItems.MUTAGENIC_MUSHROOM.get());
+            event.accept(ModItems.TEA_MUSHROOM.get());
+            event.accept(ModItems.BANQUET_CHICKEN_KEY.get());
+            event.accept(ModItems.CHICKEN_PIECE.get());
+            event.accept(ModItems.STAGE_KEY.get());
+            event.accept(ModItems.SPIRIT_STICK.get());
+            event.accept(ModItems.SPIRIT_INGOT.get());
+            event.accept(ModItems.MIRROR_FRAGMENT.get());
+            event.accept(ModItems.MIRROR_INGOT.get());
+            event.accept(ModItems.TIME_SHARD.get());
+            event.accept(ModItems.CLOWN_MASK.get());
+
+            event.accept(ModBlocks.WHITE_MARBLE.get());
+            event.accept(ModBlocks.WHITE_MARBLE_BRICKS.get());
+            event.accept(ModBlocks.ETERNAL_LEAVES.get());
+            event.accept(ModBlocks.PULSATING_CRAFTING_TABLE.get());
+            event.accept(ModBlocks.EDIBLE_MEAT_BLOCK.get());
+            event.accept(ModBlocks.HUNGER_BLOCK.get());
+            event.accept(ModBlocks.PALE_WALL_MUSHROOM.get());
+            event.accept(ModBlocks.CRIMSON_WALL_MUSHROOM.get());
+            event.accept(ModBlocks.FACE_HAPPY.get());
+            event.accept(ModBlocks.FACE_ANGRY.get());
+            event.accept(ModBlocks.FACE_SAD.get());
+            event.accept(ModBlocks.FACE_FEARFUL.get());
+            event.accept(ModBlocks.FACE_NEUTRAL.get());
+            event.accept(ModBlocks.PASTEL_WHITE_STONE.get());
+            event.accept(ModBlocks.PASTEL_ORANGE_STONE.get());
+            event.accept(ModBlocks.PASTEL_MAGENTA_STONE.get());
+            event.accept(ModBlocks.PASTEL_LIGHT_BLUE_STONE.get());
+            event.accept(ModBlocks.PASTEL_YELLOW_STONE.get());
+            event.accept(ModBlocks.PASTEL_LIME_STONE.get());
+            event.accept(ModBlocks.PASTEL_PINK_STONE.get());
+            event.accept(ModBlocks.PASTEL_GRAY_STONE.get());
+            event.accept(ModBlocks.PASTEL_LIGHT_GRAY_STONE.get());
+            event.accept(ModBlocks.PASTEL_CYAN_STONE.get());
+            event.accept(ModBlocks.PASTEL_PURPLE_STONE.get());
+            event.accept(ModBlocks.PASTEL_BLUE_STONE.get());
+            event.accept(ModBlocks.PASTEL_BROWN_STONE.get());
+            event.accept(ModBlocks.PASTEL_GREEN_STONE.get());
+            event.accept(ModBlocks.PASTEL_RED_STONE.get());
+            event.accept(ModBlocks.PASTEL_BLACK_STONE.get());
         }
     }
 

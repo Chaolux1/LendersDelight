@@ -66,4 +66,8 @@ public class FoodValues {
     public static final FoodProperties SYMBIOCTO_TENTACLE = (new FoodProperties.Builder()).nutrition(2).saturationMod(0.7F).meat().build();
     public static final FoodProperties URCHINKIN = (new FoodProperties.Builder()).nutrition(6).saturationMod(0.7F).meat().effect(() -> new MobEffectInstance(MobEffects.POISON, 80, 1, false, false,true), 1.0F).build();
     public static final FoodProperties URCHINKIN_PUMPKIN = (new FoodProperties.Builder()).nutrition(12).saturationMod(1.1F).effect(() -> new MobEffectInstance(ModEffects.NOURISHMENT.get(), 1600, 0, false, false,true), 1.0F).effect(() -> new MobEffectInstance(MobEffects.REGENERATION, 200, 1, false, false,true), 1.0F).build();
+    public static final FoodProperties MUTAGENIC_MUSHROOM = (new FoodProperties.Builder()).nutrition(2).saturationMod(0.3F).meat().build();
+    public static final FoodProperties TEA_MUSHROOM = (new FoodProperties.Builder()).nutrition(2).saturationMod(0.3F).meat().build();
+    public static final FoodProperties CHICKEN_PIECE = (new FoodProperties.Builder()).nutrition(7).saturationMod(0.3F).meat().build();
+
 }

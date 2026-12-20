@@ -1,0 +1,33 @@
+{
+  "type": "lendersdelight:pulsating",
+  "ingredients": [
+    {
+      "item": "lendersdelight:mist_fragment"
+    },
+    {
+      "item": "lendersdelight:mist_fragment"
+    },
+    {
+      "item": "lendersdelight:mist_fragment"
+    },
+    {
+      "item": "lendersdelight:mist_fragment"
+    },
+    {
+      "item": "lendersdelight:mist_fragment"
+    },
+    {
+      "item": "lendersdelight:mist_fragment"
+    },
+    {
+      "item": "lendersdelight:mist_fragment"
+    },
+    {
+      "item": "lendersdelight:mist_fragment"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "item": "lendersdelight:mist_key"
+  }
+}

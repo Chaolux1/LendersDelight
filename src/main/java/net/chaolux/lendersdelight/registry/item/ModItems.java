@@ -84,9 +84,27 @@ public class ModItems {
     public static final ItemEntry<SymbioctoTentacleItem> SYMBIOCTO_TENTACLE;
     public static final ItemEntry<ConsumableItem> URCHINKIN;
     public static final ItemEntry<UrchinkinPumpkinItem> URCHINKIN_PUMPKIN;
-    public static final ItemEntry<KnifeItem> LACRIMA_ANCHOR_KNIFE;
+    public static final ItemEntry<KnifeItem> LACRIME_ANCHOR_KNIFE;
     public static final ItemEntry<StatConsumableItem> RAW_BRUTE_DEEPLING_MEAT;
     public static final ItemEntry<StatConsumableItem> RAW_WARLOCK_DEEPLING_MEAT;
+    public static final ItemEntry<Item> MIST_KEY;
+    public static final ItemEntry<Item> MIST_FRAGMENT;
+    public static final ItemEntry<Item> DRUID_KEY;
+    public static final ItemEntry<Item> DRUID_STAFF;
+    public static final ItemEntry<Item> MANDRAKE_LEAF;
+    public static final ItemEntry<Item> MANYFACE_KEY;
+    public static final ItemEntry<Item> MYCELIUM_KEY;
+    public static final ItemEntry<Item> MUTAGENIC_MUSHROOM;
+    public static final ItemEntry<Item> TEA_MUSHROOM;
+    public static final ItemEntry<Item> BANQUET_CHICKEN_KEY;
+    public static final ItemEntry<Item> CHICKEN_PIECE;
+    public static final ItemEntry<Item> STAGE_KEY;
+    public static final ItemEntry<Item> SPIRIT_STICK;
+    public static final ItemEntry<Item> SPIRIT_INGOT;
+    public static final ItemEntry<Item> MIRROR_FRAGMENT;
+    public static final ItemEntry<Item> MIRROR_INGOT;
+    public static final ItemEntry<Item> TIME_SHARD;
+    public static final ItemEntry<ArmorItem> CLOWN_MASK;
 
     public static ItemBuilder<StatConsumableItem,Registrate> registerWithTab(String name, FoodProperties foodProperties,boolean value) {
         return registerWithTab(name,foodProperties,properties -> new StatConsumableItem(properties,value));
@@ -126,6 +144,14 @@ public class ModItems {
 
     private static <T extends Item> ItemEntry<T> knifeItem(String name, NonNullFunction<Item.Properties,T> propertiesTNonNullFunction) {
         return REGISTRATE.item(name,propertiesTNonNullFunction).model((itemTDataGenContext, registrateItemModelProvider) -> registrateItemModelProvider.handheld(itemTDataGenContext)).register();
+    }
+
+    public static ItemEntry<Item> ingredientItem(String name) {
+        return REGISTRATE.item(name,Item::new).register();
+    }
+
+    public static ItemEntry<Item> keyItem(String name) {
+        return REGISTRATE.item(name,Item::new).properties(properties -> properties.stacksTo(1)).register();
     }
 
     public static void register() {
@@ -205,9 +231,28 @@ public class ModItems {
         ABYSSAL_KNIFE = knifeItem("abyssal_knife", properties -> new AbyssalKnife(Tiers.NETHERITE, 0.5F, -2.0F, properties.fireResistant()));
         ANCIENT_KNIFE = knifeItem("ancient_knife", properties -> new KnifeItem(Tiers.DIAMOND, 0.5F, -2.0F, properties));
         BLACK_STEEL_KNIFE = knifeItem("black_steel_knife", properties -> new KnifeItem(Tiers.DIAMOND, 0.5F, -2.0F, properties));
-        IGNITIUM_KNIFE = knifeItem("ignitium_knife", properties -> new KnifeItem(Tiers.DIAMOND, 0.5F, -2.0F, properties));
-        WITHERITE_KNIFE = knifeItem("witherite_knife", properties -> new KnifeItem(Tiers.DIAMOND, 0.5F, -2.0F, properties));
+        IGNITIUM_KNIFE = knifeItem("ignitium_knife", properties -> new KnifeItem(Tiers.DIAMOND, 0.5F, -2.0F, properties.fireResistant()));
+        WITHERITE_KNIFE = knifeItem("witherite_knife", properties -> new KnifeItem(Tiers.DIAMOND, 0.5F, -2.0F, properties.fireResistant()));
         CURSIUM_KNIFE = knifeItem("cursium_knife", properties -> new KnifeItem(Tiers.NETHERITE, 0.5F, -2.0F, properties.fireResistant()));
-        LACRIMA_ANCHOR_KNIFE = knifeItem("lacrima_anchor_knife", properties -> new KnifeItem(Tiers.NETHERITE, 0.5F, -2.0F, properties.fireResistant()));
+        LACRIME_ANCHOR_KNIFE = knifeItem("lacrime_anchor_knife", properties -> new KnifeItem(Tiers.NETHERITE, 0.5F, -2.0F, properties));
+
+        MIST_KEY=keyItem("mist_key");
+        MIST_FRAGMENT=ingredientItem("mist_fragment");
+        DRUID_KEY=keyItem("druid_key");
+        DRUID_STAFF=REGISTRATE.item("druid_staff",Item::new).properties(properties -> properties.durability(256)).register();
+        MANDRAKE_LEAF=ingredientItem("mandrake_leaf");
+        MANYFACE_KEY=keyItem("manyface_key");
+        MYCELIUM_KEY =keyItem("mycelium_key");
+        MUTAGENIC_MUSHROOM=registerWithTab("mutagenic_mushroom",FoodValues.MUTAGENIC_MUSHROOM,Item::new).register();
+        TEA_MUSHROOM=registerWithTab("tea_mushroom",FoodValues.TEA_MUSHROOM,Item::new).register();
+        BANQUET_CHICKEN_KEY=keyItem("banquet_chicken_key");
+        CHICKEN_PIECE=registerWithTab("chicken_piece",FoodValues.CHICKEN_PIECE,Item::new).register();
+        STAGE_KEY=keyItem("stage_key");
+        SPIRIT_STICK=ingredientItem("spirit_stick");
+        SPIRIT_INGOT=ingredientItem("spirit_ingot");
+        MIRROR_FRAGMENT=ingredientItem("mirror_fragment");
+        MIRROR_INGOT=ingredientItem("mirror_ingot");
+        TIME_SHARD=ingredientItem("time_shard");
+        CLOWN_MASK=REGISTRATE.item("clown_mask",properties -> new ArmorItem(ArmorMaterials.LEATHER,ArmorItem.Type.HELMET,properties)).register();
     }
 }

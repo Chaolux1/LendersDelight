@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "north": "lendersdelight:block/face_neutral",
+    "south": "minecraft:block/stone_bricks",
+    "east": "minecraft:block/stone_bricks",
+    "west": "minecraft:block/stone_bricks",
+    "up": "minecraft:block/stone_bricks",
+    "down": "minecraft:block/stone_bricks"
+  }
+}
